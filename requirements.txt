@@ -1,0 +1,5 @@
+vosk~=0.3.45
+openai-whisper~=20250625
+torch~=2.9.1
+librosa~=0.11.0
+transformers~=4.57.6
