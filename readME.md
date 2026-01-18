@@ -18,3 +18,4 @@ Wav2Vec2 - в качестве исследовательского вариан
 3) Установить зависимости pip install -r requirements.txt
 4) Запустить файлы моделей командой python tester_vosk.py (имена файлов менять при необходимости)
 5) Результаты сохраняются в корне проекта в json файл
+6) !pip install -U openai-whisper torch --quiet (установка whisper)
